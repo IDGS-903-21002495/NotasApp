@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74814610621",
+    "project_id": "notas-addec",
+    "storage_bucket": "notas-addec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74814610621:android:ed5c078921ec9fce1c6bd4",
+        "android_client_info": {
+          "package_name": "com.cielo.notasapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ6pdVtTMmls7A1Q1ioAnULbnsykz92Oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
